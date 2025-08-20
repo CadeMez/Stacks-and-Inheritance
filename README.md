@@ -41,5 +41,3 @@ Abstract Array Stack:  <br/>
 ```
 --!>
 
-
-x1.00
